@@ -11,7 +11,7 @@ class Guion < Formula
     end
     on_intel do
       url "https://github.com/rmichaelthomas/guion/releases/download/v0.12.0/guion-macos-x86_64.tar.gz"
-      sha256 "75b7aa45f6daea567a1d6a81f591c3d3747dadb327befee16be17b0ccee7c628"
+      sha256 "9eedbb1318e650667ac7892258ace3f267d216947050276034a9d865b0cd17c5"
     end
   end
 
