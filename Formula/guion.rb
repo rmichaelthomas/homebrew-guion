@@ -1,28 +1,28 @@
 class Guion < Formula
   desc "Programming language with readable syntax, explicit permissions and a built-in package registry"
   homepage "https://rmichaelthomas.github.io/guion/"
-  version "0.12.0"
+  version "0.13.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/rmichaelthomas/guion/releases/download/v0.12.0/guion-macos-aarch64.tar.gz"
-      sha256 "f6b21fa1866675e79f2ffdad972902312c0be7fcceb67294aa90a31241bf6305"
+      url "https://github.com/rmichaelthomas/guion/releases/download/v0.13.0/guion-macos-aarch64.tar.gz"
+      sha256 "088673f1564ce043cae42a35c22eac0a3f51239cdf96252e514992266bc8f6c1"
     end
     on_intel do
-      url "https://github.com/rmichaelthomas/guion/releases/download/v0.12.0/guion-macos-x86_64.tar.gz"
-      sha256 "9eedbb1318e650667ac7892258ace3f267d216947050276034a9d865b0cd17c5"
+      url "https://github.com/rmichaelthomas/guion/releases/download/v0.13.0/guion-macos-x86_64.tar.gz"
+      sha256 "8dc90a353fbd0cb0fb39bc8f9341cbd40528ece2a567bf1f733be311cb156555"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rmichaelthomas/guion/releases/download/v0.12.0/guion-debian-aarch64.tar.gz"
-      sha256 "64b69c3ac8e241f7fc3624018a9bfa4702dd57461d5bbba9566a842aaca4664b"
+      url "https://github.com/rmichaelthomas/guion/releases/download/v0.13.0/guion-debian-aarch64.tar.gz"
+      sha256 "ce1d3e9d733d2893df1e0d77b663dc8c8a2bf6c83026dc64a99c7073fa6be9e6"
     end
     on_intel do
-      url "https://github.com/rmichaelthomas/guion/releases/download/v0.12.0/guion-debian-x86_64.tar.gz"
-      sha256 "064b7d8848f6178e685bf4d0aae6b013a3beb04d436217773c60ef2414b480d6"
+      url "https://github.com/rmichaelthomas/guion/releases/download/v0.13.0/guion-debian-x86_64.tar.gz"
+      sha256 "301fc2db9546d02991555276cc0cf5a929163788fc3d6f4d936b883a4c8c3cd1"
     end
   end
 
